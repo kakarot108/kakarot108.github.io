@@ -3,13 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Trinath Mahato | Climate Tech Manager</title>
-    <meta name="description" content="Portfolio of Trinath Mahato, Manager, Climate Tech at CEED India. Specialist in geospatial modelling, Earth observation, and climate action planning.">
+    <title>Trinath Mahato | Doctoral Researcher & Climate Tech Consultant</title>
+    <meta name="description" content="Portfolio of Trinath Mahato, Doctoral Researcher in Urban Innovation & Sustainability at AIT and Consultant (Former Manager, Climate Tech) at CEED India. Specialist in geospatial modelling, Earth observation, and climate action planning.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <!-- FontAwesome for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Leaflet CSS for Career Trajectory Map (No API key required) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -18,6 +20,7 @@
             <a href="#" class="logo">TM.</a>
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
+                <li><a href="#trajectory">Trajectory</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#education">Education</a></li>
                 <li class="dropdown">
@@ -43,8 +46,8 @@
         <div class="hero-content">
             <h2 class="greeting">Hello, I'm</h2>
             <h1 class="name">Trinath Mahato</h1>
-            <h3 class="role">Manager, Climate Tech</h3>
-            <p class="tagline">Leveraging geospatial modelling, Earth observation, and climate analytics to drive environmental resilience and sustainable action.</p>
+            <h3 class="role">Doctoral Researcher, AIT | Consultant, CEED India</h3>
+            <p class="tagline">Leveraging geospatial modelling, Earth observation, and climate analytics to drive urban sustainability, environmental resilience, and climate action.</p>
             <div class="social-links">
                 <a href="mailto:mahatotrinath1@gmail.com" target="_blank" title="Email"><i class="fa-solid fa-envelope"></i></a>
                 <a href="https://scholar.google.com/citations?user=j8fa-oMAAAAJ&hl=en" target="_blank" title="Google Scholar"><i class="fa-solid fa-graduation-cap"></i></a>
@@ -67,12 +70,14 @@
                 <h2 class="section-title">About Me</h2>
                 <div class="about-grid">
                     <div class="about-text glass-card">
-                        <p>I am currently the Manager of Climate Tech at the Centre for Environment and Energy Development (CEED India) in Ranchi, Jharkhand. My expertise lies at the intersection of climate analytics, geospatial modelling, and applied Earth observation for environmental assessment.</p>
-                        <p>I specialize in developing country-level and district-scale climate dashboards, assessing GHG inventories, and planning localized Net Zero strategies. My academic background and field experience provide a robust foundation for delivering data-driven solutions to climate challenges.</p>
+                        <p>I am a Doctoral Researcher in Urban Innovation and Sustainability at the Asian Institute of Technology (AIT) in Pathum Thani, Thailand, and a Consultant at the Centre for Environment and Energy Development (CEED India), where I previously served as Manager of Climate Tech.</p>
+                        <p>Over more than four years at CEED India, progressing from Research Associate and Senior Associate to Manager and Consultant, my work has focused on country- and district-scale climate dashboards, GHG inventories, industrial decarbonization, and localized Net Zero planning using satellite remote sensing and GIS.</p>
                     </div>
                     <div class="interests glass-card">
                         <h3>Research Interests</h3>
                         <div class="tags">
+                            <span class="tag">Urban Sustainability</span>
+                            <span class="tag">Urban Innovation</span>
                             <span class="tag">Wildfire Dynamics</span>
                             <span class="tag">Crop Fire</span>
                             <span class="tag">Climate Change</span>
@@ -81,7 +86,7 @@
                             <span class="tag">Vegetation Monitoring</span>
                             <span class="tag">Land Degradation</span>
                             <span class="tag">Biomass Carbon</span>
-                            <span class="tag">LULC & Hydrology</span>
+                            <span class="tag">LULC &amp; Hydrology</span>
                             <span class="tag">Climate Risk</span>
                         </div>
                     </div>
@@ -89,21 +94,78 @@
             </div>
         </section>
 
-        <section id="experience" class="section bg-light-alt">
+        <section id="trajectory" class="section bg-light-alt">
+            <div class="container">
+                <h2 class="section-title">Academic &amp; Career Journey</h2>
+                <p class="section-subtitle">From undergraduate geography in West Bengal to doctoral research in Thailand.</p>
+
+                <div class="trajectory-wrapper glass-card">
+                    <div class="trajectory-layout">
+                        <div class="trajectory-sidebar">
+                            <div class="trajectory-sidebar-header">
+                                <span>Timeline (2016 – Present)</span>
+                                <button type="button" class="traj-reset-link" id="traj-reset">
+                                    <i class="fa-solid fa-rotate-left"></i> Reset map view
+                                </button>
+                            </div>
+                            <div class="trajectory-list" id="trajectory-steps">
+                                <!-- Populated by script.js -->
+                            </div>
+                        </div>
+                        <div class="trajectory-map-panel">
+                            <div id="career-map" aria-label="Map of academic and career locations"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section">
             <div class="container">
                 <h2 class="section-title">Experience</h2>
                 <div class="timeline">
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
                         <div class="timeline-content glass-card">
-                            <span class="date">Sep 2022 – Present</span>
-                            <h3>Manager, Climate Tech</h3>
-                            <h4>Centre for Environment and Energy Development (CEED India) — Ranchi, Jharkhand</h4>
+                            <span class="date">Aug 2026 – Present</span>
+                            <h3>Doctoral Researcher</h3>
+                            <h4>Asian Institute of Technology (AIT), Pathum Thani, Thailand</h4>
                             <ul>
-                                <li>Lead satellite and GIS-based analyses on land degradation, forest cover dynamics, forest fire risk, and climate vulnerability.</li>
-                                <li>Develop geospatial workflows using Python, R, Google Earth Engine, and GIS platforms for environmental monitoring.</li>
-                                <li>Contribute to city- and district-scale climate action plans for Ranchi and Varanasi.</li>
-                                <li>Design Gram Panchayat-level climate dashboards for emissions tracking and local planning.</li>
+                                <li>Doctoral research in Urban Innovation and Sustainability focusing on urban climate resilience, land-use dynamics, and environmental monitoring.</li>
+                                <li>Applying multi-temporal satellite remote sensing, spatial modelling, and interactive dashboard development to urban and regional sustainability problems.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="date">Sep 2022 – Present</span>
+                            <h3>Consultant &amp; Former Manager, Climate Tech</h3>
+                            <h4>Centre for Environment and Energy Development (CEED India), Ranchi, Jharkhand, India</h4>
+                            <div class="role-progression">
+                                <div class="role-step">
+                                    <span class="role-title">Consultant</span>
+                                    <span class="role-period">Oct 2026 – Present</span>
+                                </div>
+                                <div class="role-step">
+                                    <span class="role-title">Manager, Climate Tech</span>
+                                    <span class="role-period">Jan 2026 – Oct 2026</span>
+                                </div>
+                                <div class="role-step">
+                                    <span class="role-title">Senior Associate</span>
+                                    <span class="role-period">Mar 2025 – Feb 2026</span>
+                                </div>
+                                <div class="role-step">
+                                    <span class="role-title">Research Associate, Climate Tech</span>
+                                    <span class="role-period">Sep 2022 – Feb 2026</span>
+                                </div>
+                            </div>
+                            <ul>
+                                <li>Lead satellite and GIS-based analyses on land degradation, forest cover dynamics, agricultural ecosystem monitoring, forest fire risk, and climate vulnerability.</li>
+                                <li>Develop geospatial workflows using Python, R, JavaScript, Google Earth Engine, and GIS platforms (QGIS, ArcMap, ERDAS IMAGINE, SNAP, ENVI) for environmental monitoring.</li>
+                                <li>Contribute to city- and district-scale climate action plans for Ranchi and Varanasi, as well as industrial decarbonization and carbon sequestration studies.</li>
+                                <li>Design Gram Panchayat-level climate dashboards for emissions tracking and local Net Zero planning.</li>
                                 <li>Coordinate field-based activity-data collection for GHG inventories.</li>
                                 <li>Develop and maintain country-level climate dashboards and Net Zero monitoring platforms.</li>
                             </ul>
@@ -113,35 +175,49 @@
             </div>
         </section>
 
-        <section id="education" class="section">
+        <section id="education" class="section bg-light-alt">
             <div class="container">
                 <h2 class="section-title">Education</h2>
                 <div class="grid-3">
                     <div class="edu-card glass-card">
-                        <span class="date">Dec 2020 – Aug 2022</span>
+                        <span class="date">Aug 2026 – Dec 2029</span>
+                        <h3>Doctor of Philosophy (Ph.D.)</h3>
+                        <h4>Asian Institute of Technology (AIT), Thailand</h4>
+                        <p class="score"><strong>Field:</strong> Urban Innovation and Sustainability</p>
+                        <p class="dissertation"><strong>Focus:</strong> Exploring Urban Innovation &amp; Sustainability, scholarly research, and dashboard development</p>
+                    </div>
+                    <div class="edu-card glass-card">
+                        <span class="date">Jul 2025 – Sep 2026</span>
+                        <h3>PG Diploma in Environmental Law and Policy</h3>
+                        <h4>National Law University, Delhi &amp; WWF-India (Online)</h4>
+                        <p class="score"><strong>Grade:</strong> O (Outstanding)</p>
+                        <p class="dissertation"><strong>Focus:</strong> Distance/online program jointly offered by NLU Delhi and the Centre for Environmental Law (CEL), WWF-India, covering national and international environmental law, climate change policy, biodiversity conservation, EIA, forest &amp; wildlife laws, and environmental governance</p>
+                    </div>
+                    <div class="edu-card glass-card">
+                        <span class="date">Nov 2020 – Aug 2022</span>
                         <h3>M.Sc. in Geoinformatics</h3>
                         <h4>Central University of Jharkhand</h4>
-                        <p class="score"><strong>GPA:</strong> 9.21/10</p>
+                        <p class="score"><strong>GPA:</strong> 9.21/10 (92%)</p>
                         <p class="dissertation"><strong>Dissertation:</strong> Monitoring Tea Plantations during 1990 to 2022 using Multi-Temporal Satellite Data in Assam, India</p>
                     </div>
                     <div class="edu-card glass-card">
-                        <span class="date">Jul 2019 – Aug 2020</span>
-                        <h3>PG Diploma in Remote Sensing & GIS</h3>
+                        <span class="date">Aug 2019 – Sep 2020</span>
+                        <h3>PG Diploma in Remote Sensing &amp; GIS</h3>
                         <h4>Banaras Hindu University</h4>
-                        <p class="score"><strong>GPA:</strong> 8.33/10</p>
+                        <p class="score"><strong>GPA:</strong> 8.33/10 (72%)</p>
                         <p class="dissertation"><strong>Dissertation:</strong> Mangrove Vegetation Health and Land Surface Temperature Analysis: A Case Study of Sundarbans</p>
                     </div>
                     <div class="edu-card glass-card">
                         <span class="date">Jul 2016 – Jul 2019</span>
                         <h3>B.A. in Geography (Honours)</h3>
-                        <h4>Kazi Nazrul University</h4>
-                        <p class="score"><strong>Score:</strong> 71.2%</p>
+                        <h4>Kazi Nazrul University, Asansol</h4>
+                        <p class="score"><strong>Grade:</strong> 71.25%</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="projects" class="section bg-light-alt">
+        <section id="projects" class="section">
             <div class="container">
                 <h2 class="section-title">Interactive Projects</h2>
                 <p class="section-subtitle">A collection of Earth Engine applications and dashboards I've developed.</p>
@@ -195,7 +271,7 @@
             </div>
         </section>
 
-        <section id="skills" class="section">
+        <section id="skills" class="section bg-light-alt">
             <div class="container">
                 <h2 class="section-title">Technical Skills</h2>
                 <div class="skills-container glass-card">
@@ -238,24 +314,25 @@
             </div>
         </section>
 
-        <section id="publications" class="section bg-light-alt">
+        <section id="publications" class="section">
             <div class="container" style="text-align: center;">
                 <h2 class="section-title">Publications & Reports</h2>
                 <div class="pub-list" style="text-align: left;">
                     <div class="pub-category glass-card">
                         <h3><i class="fa-solid fa-book-journal-whills" style="color: var(--primary); margin-right: 10px;"></i> Journal Articles</h3>
                         <ul>
-                            <li><strong>Mahato, T.</strong>, Parida, B. R., & Bar, S. (2024). Assessing tea plantations biophysical and biochemical characteristics in Northeast India using satellite data. <em>Environmental Monitoring and Assessment</em>. <a href="https://doi.org/10.1007/s10661-024-12502-8" target="_blank">DOI <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.8rem;"></i></a></li>
-                            <li>Parida, B. R., <strong>Mahato, T.</strong>, & Ghosh, S. (2024). Monitoring tea plantations during 1990–2022 using multi-temporal satellite data in Assam. <em>Tropical Ecology</em>. <a href="https://doi.org/10.1007/s42965-023-00304-x" target="_blank">DOI <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.8rem;"></i></a></li>
+                            <li><strong>Mahato, T.</strong>, Parida, B. R., &amp; Bar, S. (2024). Assessing tea plantations biophysical and biochemical characteristics in Northeast India using satellite data. <em>Environmental Monitoring and Assessment</em>, 196, Article 327. <a href="https://doi.org/10.1007/s10661-024-12502-8" target="_blank">DOI <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.8rem;"></i></a></li>
+                            <li>Parida, B. R., <strong>Mahato, T.</strong>, &amp; Ghosh, S. (2024). Monitoring tea plantations during 1990–2022 using multi-temporal satellite data in Assam (India). <em>Tropical Ecology</em>, 65, 387–398. <a href="https://doi.org/10.1007/s42965-023-00304-x" target="_blank">DOI <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.8rem;"></i></a></li>
+                            <li><strong>Mahato, T.</strong>, Pandey, S., Kumari, S., &amp; Afreen, T. (2024). Temporal analysis of climate variability and PM2.5 concentration trends in Gaya City, Bihar: A 30-year assessment (1990–2023). <em>International Journal of Environmental Sciences</em>, 128–138. <a href="https://doi.org/10.64252/yenqhz74" target="_blank">DOI <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.8rem;"></i></a></li>
                         </ul>
                     </div>
                     <div class="pub-category glass-card">
                         <h3><i class="fa-solid fa-chart-pie" style="color: var(--primary); margin-right: 10px;"></i> Key Reports</h3>
                         <ul>
-                            <li>Afreen, A., <strong>Mahato, T.</strong>, et al. (2025). Ranchi Climate Action Plan 2025: Building a Climate-Resilient City.</li>
-                            <li><strong>Mahato, T.</strong>, & Ashok, A. (2025). Decarbonizing Jharkhand's Industrial Sector for a Sustainable Future (WRI India & CEED).</li>
-                            <li><strong>Mahato, T.</strong>, et al. (2025). District Climate Action Plan: Varanasi (Govt. of UP & CEED).</li>
-                            <li><strong>Mahato, T.</strong>, & Afreen, A. (2025). Scorching Reality: Rising Heatwaves in India (The Case of Jharkhand).</li>
+                            <li>Afreen, A., <strong>Mahato, T.</strong>, Mishra, N., &amp; Sethia, R. (2025). Ranchi Climate Action Plan 2025: Building a Climate-Resilient City. <em>Government of Jharkhand &amp; Centre for Environment and Energy Development (CEED)</em>.</li>
+                            <li><strong>Mahato, T.</strong>, &amp; Ashok, A. (2025). Decarbonizing Jharkhand’s Industrial Sector for a Sustainable Future: Pathways to Environmental and Economic Resilience. <em>WRI India &amp; Centre for Environment and Energy Development (CEED)</em>.</li>
+                            <li><strong>Mahato, T.</strong>, Afreen, A., Mishra, N., Sethia, R., &amp; Ram, M. (2025). District Climate Action Plan: Varanasi. <em>Directorate of Environment, Uttar Pradesh Climate Change Authority, Dept. of Environment, Forest and Climate Change, Govt. of Uttar Pradesh &amp; CEED</em>.</li>
+                            <li><strong>Mahato, T.</strong>, &amp; Afreen, A. (2025). Scorching Reality: Rising Heatwaves in India (The Case of Jharkhand). <em>Centre for Environment and Energy Development (CEED)</em>.</li>
                         </ul>
                     </div>
                 </div>
@@ -270,7 +347,7 @@
             <div class="footer-content">
                 <div class="footer-left">
                     <h2>Trinath Mahato</h2>
-                    <p>Manager, Climate Tech @ CEED India</p>
+                    <p>Doctoral Researcher @ AIT | Consultant @ CEED India</p>
                 </div>
                 <div class="footer-right">
                     <div class="social-links">
@@ -287,6 +364,8 @@
         </div>
     </footer>
 
+    <!-- Leaflet JS (No API key required) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
     <script src="script.js"></script>
 </body>
 </html>

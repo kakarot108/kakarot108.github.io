@@ -1,0 +1,301 @@
+%-------------------------
+% Industry & Research Climate Tech / Geospatial CV - Trinath Mahato
+% Style: ATS-readable professional resume with full research record
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage[includefoot]{geometry}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{newtxtext}
+\usepackage[final]{microtype}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\definecolor{Navy}{HTML}{263B53}
+\definecolor{Teal}{HTML}{7B8A99}
+\definecolor{Slate}{HTML}{5B6570}
+\definecolor{Mist}{HTML}{F4F6F8}
+\hypersetup{colorlinks=true, urlcolor=Navy}
+
+\geometry{
+  top=0.40in,
+  bottom=0.42in,
+  left=0.40in,
+  right=0.40in
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[L]{\scriptsize\color{Slate}\textbf{Trinath Mahato}\enspace|\enspace GIS, Climate Tech \& Urban Sustainability}
+\fancyfoot[R]{\scriptsize\color{Slate}\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\urlstyle{same}
+\raggedright
+\raggedbottom
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
+\setlist[itemize]{leftmargin=0.19in, itemsep=1pt, topsep=1pt, parsep=0pt, partopsep=0pt}
+\setlist[enumerate]{leftmargin=0.23in, itemsep=2pt, topsep=1pt, parsep=0pt, partopsep=0pt}
+
+\titleformat{\section}{\large\bfseries\color{Navy}}{}{0pt}{}[\vspace{-3pt}{\color{Teal}\titlerule}]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+
+\newcommand{\cvdate}[1]{{\footnotesize\color{Slate}#1}}
+\newcommand{\cvtext}[1]{\small #1}
+\newcommand{\cvsubhead}[1]{\vspace{4pt}\noindent{\small\bfseries\color{Navy}#1}\par\vspace{0pt}}
+
+\newcommand{\cvEntry}[4]{%
+  \vspace{0.5pt}\noindent\begin{tabularx}{\textwidth}{@{}Xr@{}}
+    {\bfseries\color{Navy}#2} & \cvdate{#1}\\[-2pt]
+    \multicolumn{2}{@{}>{\raggedright\arraybackslash}X@{}}{\small\textit{#3}\enspace\textcolor{Teal}{|}\enspace #4}
+  \end{tabularx}\par\vspace{0.5pt}
+}
+
+\newcommand{\cvEntryNoLoc}[3]{%
+  \vspace{0.5pt}\noindent\begin{tabularx}{\textwidth}{@{}Xr@{}}
+    {\bfseries\color{Navy}#2} & \cvdate{#1}\\[-2pt]
+    \multicolumn{2}{@{}>{\raggedright\arraybackslash}X@{}}{\small\textit{#3}}
+  \end{tabularx}\par\vspace{0.5pt}
+}
+
+\newcommand{\cvEntryNoLocTight}[3]{%
+  \noindent\begin{tabularx}{\textwidth}{@{}Xr@{}}
+    {\bfseries\color{Navy}#2} & \cvdate{#1}\\[-3pt]
+    \multicolumn{2}{@{}>{\raggedright\arraybackslash}X@{}}{\small\textit{#3}}
+  \end{tabularx}\par\vspace{-1.5pt}
+}
+
+\newcommand{\cvDetail}[1]{%
+  \noindent{\small\color{black!88}#1}\par\vspace{0.5pt}
+}
+
+\newcommand{\cvBulletsStart}{\begin{itemize}[leftmargin=0.19in, itemsep=1pt, topsep=0pt]}
+\newcommand{\cvBulletsEnd}{\end{itemize}\vspace{0.5pt}}
+
+\newcommand{\skillEntry}[2]{%
+  \noindent\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash\bfseries\color{Navy}}p{1.68in}@{\hspace{0.45em}}X@{}}
+    #1 & \small #2
+  \end{tabularx}\par\vspace{0.5pt}
+}
+
+\newcommand{\publication}[1]{\item \small #1\vspace{0.5pt}}
+
+\begin{document}
+
+%----------HEADER----------
+{\LARGE\textbf{Trinath Mahato}}\\[-1pt]
+{\footnotesize\textbf{Doctoral Researcher, Urban Innovation \& Sustainability (AIT)} \;|\; \textbf{Consultant \& Former Manager, Climate Tech (CEED India)} \;|\; Remote Sensing, GIS \& Climate Risk}\\[-1pt]
+\cvtext{Asian Institute of Technology (AIT), Pathum Thani, Thailand \quad | \quad CEED India, Ranchi, Jharkhand, India}\\[2pt]
+\cvtext{\href{mailto:mahatotrinath1@gmail.com}{mahatotrinath1@gmail.com} \quad | \quad
+\href{https://scholar.google.com/citations?user=j8fa-oMAAAAJ\&hl=en}{Google Scholar} \quad | \quad
+\href{https://www.linkedin.com/in/tm112}{LinkedIn} \quad | \quad
+\href{https://orcid.org/0000-0002-6672-9107}{ORCID} \quad | \quad
+\href{https://github.com/kakarot108}{GitHub} \quad | \quad
+\href{https://kakarot108.github.io/}{Portfolio}}
+
+%----------PROFESSIONAL SUMMARY----------
+\section{Professional Summary}
+\cvDetail{Doctoral Researcher in Urban Innovation and Sustainability at the Asian Institute of Technology (AIT), Thailand, and Climate Tech Consultant (formerly Manager, Climate Tech) at the Centre for Environment and Energy Development (CEED India) with over 4 years of experience delivering data-led environmental, climate tech, and geospatial research initiatives. Combines ArcGIS Pro, ArcMap, QGIS, ERDAS IMAGINE, SNAP, ENVI, Python, R, JavaScript, Google Earth Engine, machine learning, and field data to translate multi-temporal satellite and spatial datasets across forestry, land use, agricultural ecosystem monitoring, wildfire dynamics, climate risk, GHG inventorisation, industrial decarbonisation, and carbon sequestration into interactive web dashboards, high-quality maps, peer-reviewed research, and sub-national climate action plans.}
+
+%----------EXPERIENCE----------
+\section{Professional Experience}
+
+\cvEntry{Aug. 2026--Present}{Doctoral Researcher, Urban Innovation \& Sustainability}{Asian Institute of Technology (AIT)}{Pathum Thani, Thailand}
+\cvDetail{Focus areas: Urban innovation and sustainability, climate resilience, multi-temporal Earth observation, spatial modelling, and interactive decision-support systems.}
+\cvBulletsStart
+  \item \small{Conduct doctoral research at the intersection of geospatial science, climate resilience, green cover dynamics, and urban sustainability.}
+  \item \small{Develop multi-temporal satellite remote sensing, spatial forecasting, and interactive web dashboard workflows to evaluate urban-environmental dynamics and climate risks.}
+\cvBulletsEnd
+
+\cvEntry{Sep. 2022--Present}{Consultant \& Former Manager, Climate Tech}{Centre for Environment and Energy Development (CEED India)}{Ranchi, Jharkhand, India}
+\cvDetail{\textbf{Role Progression:} Consultant (Oct. 2026--Present) \enspace|\enspace Manager, Climate Tech (Jan. 2026--Oct. 2026) \enspace|\enspace Senior Associate (Mar. 2025--Feb. 2026) \enspace|\enspace Research Associate, Climate Tech (Sep. 2022--Feb. 2026)}
+\cvDetail{Focus areas: GIS project delivery, spatial-data management, geospatial modelling, GHG inventory development, industrial decarbonisation, climate action planning, and applied Earth observation.}
+\cvBulletsStart
+  \item \small{Lead satellite- and GIS-based delivery for land-degradation, forestry and green-cover dynamics, agricultural ecosystem monitoring, forest-fire-risk, carbon sequestration potential, climate-vulnerability, and localized Net Zero assessments.}
+  \item \small{Develop repeatable geospatial and forecasting workflows in ArcGIS Pro, ArcMap, QGIS, ERDAS IMAGINE, SNAP, ENVI, Python, R, JavaScript, and Google Earth Engine for multi-temporal vector/raster processing and climate-risk interpretation.}
+  \item \small{Prepare decision-ready thematic maps, figures, interactive web applications, dashboards, and technical-report inputs that translate complex geospatial findings into actionable insights for government stakeholders and local communities.}
+  \item \small{Contribute to city- and district-scale climate action plans for Ranchi and Varanasi and industrial decarbonisation pathways for Jharkhand by integrating GHG emissions inventories, vulnerability indicators, and spatial evidence.}
+  \item \small{Design Gram Panchayat-level climate dashboards and maintain country-level climate dashboards and Net Zero monitoring platforms for emissions tracking, resilience indicators, local planning, and climate-action progress.}
+  \item \small{Coordinate field-based activity-data collection, GPS-enabled validation, and stakeholder engagement for GHG inventory development, community-level climate governance, and quality-assured interpretation of spatial results.}
+  \item \small{Collaborate across multidisciplinary project teams to translate environmental, field, and Earth-observation data into accurate, high-quality GIS deliverables and practical policy insights.}
+\cvBulletsEnd
+
+%----------SKILLS----------
+\section{Technical Skills \& Core Competencies}
+\skillEntry{GIS Platforms \& Web GIS}{ArcGIS Pro, ArcMap, QGIS, Esri Platform, Google Earth Engine, ERDAS IMAGINE, ENVI, SNAP, SAGA GIS, interactive web applications, climate dashboards, and Net Zero monitoring platforms}
+\skillEntry{GIS Data Management \& Cartography}{Vector/raster data preparation and conversion, digitising and attribution, spatial data capture, GPS data collection, georeferencing, geoprocessing, thematic mapping, map layouts, metadata-aware reproducible workflows, quality checks and field validation}
+\skillEntry{Programming \& Automation}{Python, R, JavaScript, Google Earth Engine, geospatial scripting, forecasting and spatial modelling workflows, reproducible notebooks, GitHub, Jupyter Notebook}
+\skillEntry{Data Sources \& EO Products}{Landsat, MODIS, Sentinel, satellite vegetation indices, FRP/fire products, GPP, soil moisture, PET, PAR, LULC products}
+\skillEntry{Climate, Policy \& Environmental Analysis}{GHG inventory development, carbon accounting, carbon sequestration potential, industrial decarbonisation, climate action planning, Net Zero planning, climate vulnerability, environmental law and policy, land degradation assessment, forest and agricultural ecosystem monitoring, hydrology, drought analysis}
+\skillEntry{Machine Learning \& AI}{Machine learning, deep learning, explainable AI, SHAP, time-series forecasting, spatial modelling, dashboard analytics}
+\skillEntry{Reporting \& Decision Support}{High-quality maps, figures, interactive dashboards, peer-reviewed manuscripts, policy reports, technical reports, conference abstracts, research supervision and development, LaTeX-supported academic writing}
+\skillEntry{Field \& Stakeholder Delivery}{Field survey design, GPS data collection, water quality sampling, biomass inventory, stakeholder data collection, multidisciplinary collaboration, stakeholder-facing decision support}
+
+%----------DOMAIN EXPERTISE----------
+\section{Domain Expertise}
+\cvDetail{Urban Innovation and Sustainability, GIS Mapping and Spatial Analysis, Vector and Raster Data, Geospatial Data Management, Cartographic Communication, Remote Sensing, Earth Observation, Wildfire Dynamics, Crop Fire, Climate Change, Vegetation and Green Cover Monitoring, Agricultural Ecosystem Monitoring, Land Degradation, Forest Degradation, Biomass Carbon, Industrial Decarbonisation, LULC, Hydrology, Soil Moisture, Drought, Crop Mapping, Climate Risk, Environmental Law and Policy}
+
+%----------EDUCATION----------
+\section{Education}
+
+\cvEntryNoLoc{Aug. 2026--Dec. 2029 (Expected)}{Doctor of Philosophy (Ph.D.) in Urban Innovation and Sustainability}{Asian Institute of Technology (AIT), Pathum Thani, Thailand}
+\cvDetail{Focus: Urban sustainability, climate resilience, multi-temporal Earth observation, spatial modelling, and interactive dashboard development}
+
+\cvEntryNoLoc{Jul. 2025--Sep. 2026}{Post Graduate Diploma in Environmental Law and Policy}{National Law University, Delhi \& WWF-India (Online)}
+\cvDetail{Grade: O (Outstanding)}
+\cvDetail{Focus: National and international environmental law, climate change policy, environmental impact assessment (EIA), biodiversity conservation, forest and wildlife laws, and environmental governance}
+
+\cvEntryNoLoc{Nov. 2020--Aug. 2022}{M.Sc. in Geoinformatics}{Central University of Jharkhand, Ranchi, India}
+\cvDetail{GPA: 9.21/10}
+\cvDetail{Dissertation: \textit{Monitoring Tea Plantations during 1990 to 2022 using Multi-Temporal Satellite Data in Assam, India}}
+
+\cvEntryNoLoc{Aug. 2019--Sep. 2020}{Post Graduate Diploma in Remote Sensing and GIS}{Banaras Hindu University, Varanasi, India}
+\cvDetail{GPA: 8.33/10}
+\cvDetail{Dissertation: \textit{Mangrove Vegetation Health and Land Surface Temperature Analysis: A Case Study of Sundarbans}}
+
+\cvEntryNoLoc{Jul. 2016--Jul. 2019}{B.A. in Geography (Honours)}{Kazi Nazrul University, Asansol, India}
+\cvDetail{Score: 71.25/100}
+
+%----------HONORS & AWARDS----------
+\section{Professional Recognition \& Awards}
+\cvEntryNoLoc{2026}{Academic Distinction (Grade: O -- Outstanding)}{Post Graduate Diploma in Environmental Law and Policy, National Law University, Delhi \& WWF-India}
+\cvDetail{Completed postgraduate diploma in environmental law, climate policy, and governance with the highest grade classification.}
+\cvEntryNoLoc{2024}{Oral Presentation and Published Abstract}{EGU General Assembly 2024, Vienna, Austria}
+\cvDetail{Presented research on drivers of desertification and land degradation over the Central Highlands of India.}
+\cvEntryNoLoc{2022}{Academic Achievement}{M.Sc. in Geoinformatics, Central University of Jharkhand}
+\cvDetail{Completed postgraduate degree with GPA 9.21/10 and dissertation on multi-temporal satellite monitoring of tea plantations.}
+\cvEntryNoLoc{2020}{Academic Achievement}{Post Graduate Diploma in Remote Sensing and GIS, Banaras Hindu University}
+\cvDetail{Completed diploma with GPA 8.33/10 and dissertation on mangrove vegetation health and land surface temperature.}
+\cvEntryNoLoc{Professional Training}{Advanced Geospatial and AI Training}{ISG, Central University of Jharkhand, ICAR--NAARM, NIT Warangal, Geo Vigyan, and related academic programs}
+\cvDetail{Completed training in spatial data programming, Google Earth Engine, Python/R workflows, AI in agriculture, machine learning, QGIS, and remote sensing applications.}
+
+%----------PUBLICATIONS----------
+\section{Publications, Reports \& Research Outputs}
+
+\cvsubhead{Journal Articles}
+\begin{enumerate}
+  \publication{\textbf{Mahato, T.}, Parida, B. R., \& Bar, S. (2024). Assessing tea plantations biophysical and biochemical characteristics in Northeast India using satellite data. \textit{Environmental Monitoring and Assessment}, 196, Article 327. \href{https://doi.org/10.1007/s10661-024-12502-8}{doi: 10.1007/s10661-024-12502-8}.}
+  \publication{Parida, B. R., \textbf{Mahato, T.}, \& Ghosh, S. (2024). Monitoring tea plantations during 1990--2022 using multi-temporal satellite data in Assam (India). \textit{Tropical Ecology}, 65, 387--398. \href{https://doi.org/10.1007/s42965-023-00304-x}{doi: 10.1007/s42965-023-00304-x}.}
+  \publication{\textbf{Mahato, T.}, Pandey, S., Kumari, S., \& Afreen, T. (2024). Temporal analysis of climate variability and PM2.5 concentration trends in Gaya City, Bihar: A 30-year assessment (1990-2023). \textit{International Journal of Environmental Sciences}, 128-138. \href{https://doi.org/10.64252/yenqhz74}{doi: 10.64252/yenqhz74}.}
+\end{enumerate}
+
+\cvsubhead{Published Preprints}
+\begin{enumerate}
+  \publication{\textbf{Mahato, T.}, Sarkar, S., Parida, B. R., \& Bar, S. \textit{Beyond Multispectral Limits: Satellite Embeddings for Fire Severity Estimation Across Global Biomes}. Research Square preprint. \href{https://doi.org/10.21203/rs.3.rs-9849270/v1}{doi: 10.21203/rs.3.rs-9849270/v1}.}
+\end{enumerate}
+
+\cvsubhead{Manuscripts Under Review}
+\begin{enumerate}
+  \publication{\textbf{Mahato, T.}, Parida, B. R., Das, S., Padmanaban, R., \& Bar, S. \textit{Scale-Dependent Hydroclimatic Controls on Vegetation Greening in Northeast India}. Under review in \textit{npj Geoinformatics}.}
+\end{enumerate}
+
+\cvsubhead{Reports}
+\begin{enumerate}
+  \publication{Afreen, A., \textbf{Mahato, T.}, Mishra, N., \& Sethia, R. (2025). \textit{Ranchi Climate Action Plan 2025: Building a Climate-Resilient City}. Government of Jharkhand \& Centre for Environment and Energy Development (CEED).}
+  \publication{\textbf{Mahato, T.}, \& Ashok, A. (2025). \textit{Decarbonizing Jharkhand's Industrial Sector for a Sustainable Future: Pathways to Environmental and Economic Resilience}. WRI India \& Centre for Environment and Energy Development (CEED).}
+  \publication{\textbf{Mahato, T.}, Afreen, A., Mishra, N., Sethia, R., \& Ram, M. (2025). \textit{District Climate Action Plan: Varanasi}. Directorate of Environment, Uttar Pradesh Climate Change Authority, Department of Environment, Forest and Climate Change, Government of Uttar Pradesh, with technical support from Centre for Environment and Energy Development (CEED).}
+  \publication{\textbf{Mahato, T.}, \& Afreen, A. (2025). \textit{Scorching Reality: Rising Heatwaves in India (The Case of Jharkhand)}. Centre for Environment and Energy Development (CEED).}
+\end{enumerate}
+
+\cvsubhead{Conference Proceedings}
+\begin{enumerate}
+  \publication{\textbf{Mahato, T.}, \& Kumar, M. (2024). Understanding the drivers of desertification and land degradation (DLD) over the Central Highlands of India. In \textit{EGU General Assembly 2024}. \href{https://doi.org/10.5194/egusphere-egu24-20795}{doi: 10.5194/egusphere-egu24-20795}.}
+\end{enumerate}
+
+%----------CONFERENCE PRESENTATIONS----------
+\section{Speaking, Conferences \& Workshops}
+\cvEntryNoLoc{Apr. 2024}{EGU General Assembly 2024}{Vienna, Austria}
+\cvDetail{\textbf{Mahato, T.}, \& Kumar, M. Understanding the drivers of desertification and land degradation (DLD) over the Central Highlands of India.}
+\cvEntryNoLoc{Academic Conference}{International Conference: Paper Presentation}{India}
+\cvDetail{Presented: Monitoring Tea Plantations during 1990 to 2022 using Multi-Temporal Satellite Data in Assam, India.}
+\cvEntryNoLoc{2024}{Oral Presentation}{EGU General Assembly 2024}
+\cvDetail{Research presentation on desertification, land degradation, climatic drivers, and environmental change over the Central Highlands of India.}
+\cvEntryNoLoc{Academic Conference}{Tea Plantation Monitoring using Earth Observation}{International Conference}
+\cvDetail{Presented multi-temporal satellite analysis of tea plantation dynamics in Assam, India.}
+\cvEntryNoLoc{Training Workshop}{Spatial Data Programming: R, GEE \& Python for Natural Resource Applications}{Indian Society of Geomatics \& Central University of Jharkhand}
+\cvEntryNoLoc{Workshop}{Morphometric Analysis for Geo-Hydrological and Active Tectonics Studies}{Geo Vigyan}
+
+%----------FIELD EXPERIENCE----------
+\section{Field Operations \& Research Campaigns}
+
+\cvEntryNoLoc{2025}{Net Zero Gram Panchayat Field Engagements}{Jharkhand \& Chhattisgarh, India}
+\cvBulletsStart
+  \item \small{Collected activity data for GHG inventory development and localized Net Zero planning at Gram Panchayat scale.}
+  \item \small{Engaged local stakeholders to identify emission sources and support community-level climate mitigation strategies.}
+\cvBulletsEnd
+
+\cvEntryNoLoc{2023--2024}{Land Degradation Validation Surveys}{Jharkhand, India}
+\cvBulletsStart
+  \item \small{Conducted multi-location field visits to validate remote sensing-based land degradation patterns.}
+  \item \small{Documented soil conditions, vegetation status, and anthropogenic pressures influencing land degradation.}
+\cvBulletsEnd
+
+\cvEntryNoLoc{Mar. 2022}{Tea Plantation Field Survey}{Assam, India}
+\cvBulletsStart
+  \item \small{Conducted field surveys across five districts to collect GPS coordinates and in-situ plant health parameters, including nitrogen, chlorophyll, and flavonoids.}
+  \item \small{Integrated field observations with satellite-derived vegetation indices for validation of plantation health assessments.}
+\cvBulletsEnd
+
+\cvEntryNoLoc{Mar. 2022}{Above-Ground Biomass Assessment}{Behali Reserve Forest, Assam, India}
+\cvBulletsStart
+  \item \small{Performed forest inventory and tree health assessment to support above-ground biomass and carbon stock estimation.}
+  \item \small{Collected tree-level measurements and ecological parameters for remote sensing-based biomass interpretation.}
+\cvBulletsEnd
+
+\cvEntryNoLoc{2021--2022}{Water Quality Sampling Campaign}{Varuna River, Varanasi, India}
+\cvBulletsStart
+  \item \small{Collected and analyzed physico-chemical water quality parameters through in-situ sampling and laboratory testing.}
+  \item \small{Linked field observations with satellite-derived indices to support river health and pollution hotspot assessment.}
+\cvBulletsEnd
+
+%----------TRAINING----------
+\section{Professional Development \& Certifications}
+\cvEntryNoLocTight{Training}{Artificial Intelligence in Agriculture}{Massive Open Online Course (MOOC), ICAR--National Academy of Agricultural Research Management (ICAR--NAARM), Hyderabad | Duration: 16 Apr. 2026--15 May 2026 (40 hours)}
+\cvEntryNoLocTight{Training}{Spatial Data Programming: R, GEE \& Python for Natural Resource Applications}{Indian Society of Geomatics \& Central University of Jharkhand}
+\cvEntryNoLocTight{Training}{Artificial Intelligence and Machine Learning Applications}{Department of CSE, NIT Warangal}
+\cvEntryNoLocTight{Workshop}{Morphometric Analysis for Geo-Hydrological and Active Tectonics Studies using ArcGIS \& Excel}{Geo Vigyan}
+\cvEntryNoLocTight{Certification}{Going Places with Spatial Analysis}{Esri MOOC / Technical certification}
+\cvEntryNoLocTight{Certification}{Remote Sensing Applications in Agricultural Water Management}{Academic/technical certification}
+\cvEntryNoLocTight{Certification}{One-Week QGIS Training Program}{International level}
+\cvEntryNoLocTight{Certification}{Geospatial Inputs for Enabling Master Plan Formulation}{Academic/technical certification}
+\cvEntryNoLocTight{Certification}{Applications of Geoinformatics in Ecological Studies}{Academic/technical certification}
+\cvEntryNoLocTight{Certification}{Remote Sensing Essentials}{Academic/technical certification}
+\cvEntryNoLocTight{Certification}{Spatial Data Analysis in Google Earth Engine Python API}{Academic/technical certification}
+
+%----------REFERENCES----------
+\section{References}
+\begin{minipage}[t]{0.34\textwidth}\raggedright
+\small{\textbf{Dr. Malay Pramanik; MPhil, PhD}\\
+Associate Professor, Urban Innovation and Sustainability\\
+Faculty of Climate Change and Sustainability\\
+Asian Institute of Technology (AIT), P.O. Box 4, Klong Luang, Pathumthani 12120, Thailand\\
+Email: \href{mailto:malay@ait.asia}{malay@ait.asia}; \href{mailto:malaygeo@gmail.com}{malaygeo@gmail.com}\\
+\href{https://scholar.google.com/citations?user=XjntLcEAAAAJ\&hl=en}{Google Scholar} \;|\; \href{https://www.researchgate.net/profile/Malay-Pramanik-3}{ResearchGate} \;|\; \href{https://www.scopus.com/authid/detail.uri?authorId=56835325700}{Scopus}}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.30\textwidth}\raggedright
+\small{\textbf{Dr. Bikash Ranjan Parida}\\
+Associate Professor\\
+Department of Geoinformatics\\
+Central University of Jharkhand, India\\
+Email: \href{mailto:bikashrp@gmail.com}{bikashrp@gmail.com}\\
+Phone: +91-8130848255}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.30\textwidth}\raggedright
+\small{\textbf{Dr. Somnath Bar}\\
+Postdoctoral Researcher\\
+University of California Irvine, USA\\
+Email: \href{mailto:somnatb@uci.edu}{somnatb@uci.edu}\\
+Phone: +91-9126138322}
+\end{minipage}
+
+\end{document}
